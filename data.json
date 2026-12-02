@@ -1,0 +1,1837 @@
+{
+  "updatedAt": "2026-11-12",
+  "scope": "Établissements d’enseignement supérieur et candidats à vérifier dans la commune de Cotonou",
+  "records": [
+    {
+      "id": "COT-001",
+      "name": "École Nationale d’Économie Appliquée et de Management (ENEAM)",
+      "campus": "Gbégamey",
+      "type": "École / Institut public",
+      "status": "Public",
+      "quartier": "Gbégamey",
+      "address": "Gbégamey, au bord du pavé avant le marché, Cotonou",
+      "domains": "Économie appliquée; management des organisations",
+      "site": "https://eneam.uac.bj/",
+      "email": "eneam.uac@eneam.uac.bj",
+      "phone": "+229 21 30 41 68",
+      "src": "SRC-005",
+      "verify": "Partielle — existence, statut public et adresse publiés par l’ENEAM.",
+      "comments": "Adresse institutionnelle connue; arrondissement, repère exact, présence Google Maps et coordonnées GPS à vérifier.",
+      "sources": [
+        {
+          "id": "SRC-005",
+          "title": "ENEAM — site officiel",
+          "url": "https://eneam.uac.bj/",
+          "type": "Site institutionnel",
+          "details": "Adresse de contact à Gbégamey, Cotonou; domaines de formation en économie appliquée et management.",
+          "reliability": "Élevée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-002",
+      "name": "Faculté des Sciences de la Santé (FSS-UAC)",
+      "campus": "Campus du Champ de foire",
+      "type": "École / Institut public",
+      "status": "Public",
+      "quartier": "Gbéto",
+      "address": "Champ de foire, face à la place Cardinal Bernadin Gantin, Cotonou",
+      "lat": 6.35527,
+      "lon": 2.40805,
+      "domains": "Médecine; pharmacie; nutrition et diététique; kinésithérapie; travail social",
+      "site": "https://www.fss-cotonou.com/",
+      "email": "contact@fss-cotonou.com",
+      "phone": "+229 21 30 40 95",
+      "src": "SRC-029",
+      "verify": "Partielle — adresse officielle et point cartographique concordants; fiche Google Maps non contrôlée.",
+      "comments": "Coordonnées issues d’un répertoire cartographique secondaire; vérifier le point sur Google Maps avant validation finale.",
+      "sources": [
+        {
+          "id": "SRC-029",
+          "title": "FSS-UAC — coordonnées cartographiques (Ceety Boy)",
+          "url": "https://ceetyboy.com/fr/cotonou/faculte-des-sciences-de-la-sante-d2oj",
+          "type": "Répertoire cartographique",
+          "details": "Point cartographique publié à 6.35527, 2.40805; adresse institutionnelle croisée avec SRC-006.",
+          "reliability": "Moyenne — point cartographique secondaire, à confirmer sur le terrain."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-003",
+      "name": "Université Catholique de l’Afrique de l’Ouest — Unité Universitaire de Cotonou (UCAO-UUC)",
+      "campus": "Saint-Jean / rue de l’hôpital",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "Saint-Jean",
+      "address": "Lot 246, rue de l’hôpital Saint-Jean, Cotonou",
+      "domains": "Sciences agronomiques et environnement; génie électrique et informatique; droit; économie",
+      "fields": "Sciences juridiques; économétrie et statistique appliquée; environnement",
+      "site": "https://ucaobenin.org/",
+      "email": "contact@ucaobenin.org",
+      "phone": "+229 01 21 60 40 70 / 01 56 35 14 41",
+      "src": "SRC-008",
+      "verify": "Partielle — adresse et activité académique publiées par l’UCAO-UUC.",
+      "comments": "Siège social annoncé à Saint-Jean; l’ancien site de Bon Pasteur/Cadjèhoun apparaît dans des actualités antérieures, sans point distinct cartographié ici.",
+      "sources": [
+        {
+          "id": "SRC-008",
+          "title": "UCAO-UUC — site officiel et contact",
+          "url": "https://ucaobenin.org/",
+          "type": "Site institutionnel",
+          "details": "Unité universitaire de Cotonou; adresse Lot 246, rue de l’hôpital Saint Jean; formations et contacts.",
+          "reliability": "Élevée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-004",
+      "name": "Université Africaine de Technologie et de Management (UATM/GASA-Formation)",
+      "campus": "Cadjèhoun — siège",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "Gbégamey / Cadjèhoun",
+      "address": "Rue 608, Gbégamè 3, Gbégamey, Cotonou (repère institutionnel : 2e rue à gauche après le CEG Gbégamey)",
+      "lat": 6.3598692,
+      "lon": 2.4130338,
+      "domains": "Sciences et technologies; agronomie; économie et gestion; droit et sciences politiques",
+      "site": "https://uatm-gasa.com/",
+      "src": "SRC-030",
+      "verify": "Partielle — adresse institutionnelle et point OSM concordants; fiche Google Maps non contrôlée.",
+      "comments": "Le point provient de la géométrie OSM de l’établissement; le siège est distinct des autres campus déclarés.",
+      "sources": [
+        {
+          "id": "SRC-030",
+          "title": "UATM/GASA — géométrie OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/234098281",
+          "type": "OpenStreetMap",
+          "details": "Point géocodé du campus UATM/GASA à 6.3598692, 2.4130338; adresse croisée avec WHED et annuaire MESRS.",
+          "reliability": "Moyenne — point OSM et adresse concordants, fiche Google Maps non contrôlée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-005",
+      "name": "Institut Universitaire Les Cours Sonou (LCS)",
+      "campus": "Caboma / Atinkanmey",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "Atinkanmey-Caboma",
+      "address": "Immeuble Les Cours Sonou, parcelle B, lot 66 RFU Caboma, Atinkanmey, Cotonou",
+      "domains": "Gestion; informatique; électrotechnique; sciences politiques et relations internationales",
+      "site": "https://lescoursonou-university.org/lcs/",
+      "phone": "+229 60 41 21 21 / 21 31 56 70",
+      "src": "SRC-011",
+      "verify": "Partielle — adresse institutionnelle et présence du campus déclarées; Maps/GPS à confirmer.",
+      "comments": "Campus Caboma confirmé; l’établissement annonce un second campus à Akpakpa, dont l’adresse précise reste à vérifier.",
+      "sources": [
+        {
+          "id": "SRC-011",
+          "title": "Les Cours Sonou — liste des campus",
+          "url": "https://lescoursonou-university.org/lcs/",
+          "type": "Site institutionnel",
+          "details": "Mentionne Cotonou/Caboma et Cotonou/Akpakpa; disciplines et contact général.",
+          "reliability": "Élevée pour l’existence des sites; coordonnées physiques d’Akpakpa à préciser."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-006",
+      "name": "Institut Universitaire Les Cours Sonou (LCS)",
+      "campus": "Akpakpa",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "Akpakpa",
+      "address": "Campus Akpakpa, Cotonou — adresse physique détaillée non publiée dans la source officielle",
+      "domains": "Enseignement supérieur; domaines de l’établissement à confirmer pour ce site",
+      "site": "https://lescoursonou-university.org/lcs/",
+      "phone": "+229 60 41 25 25",
+      "mapQuery": "Les Cours Sonou Akpakpa Cotonou Benin",
+      "src": "SRC-011",
+      "verify": "À vérifier — le campus Akpakpa est confirmé par l’établissement, mais aucune coordonnée assez fiable pour placer un marqueur.",
+      "comments": "La fiche My Maps ne peut pas être correctement géocodée sans adresse, code Plus ou GPS du campus Akpakpa. Un code Plus trouvé dans un annuaire tiers semble ambigu et n’est pas repris.",
+      "geoNote": "Coordonnées volontairement laissées vides pour éviter un marqueur au mauvais endroit.",
+      "sources": [
+        {
+          "id": "SRC-011",
+          "title": "Les Cours Sonou — liste des campus",
+          "url": "https://lescoursonou-university.org/lcs/",
+          "type": "Site institutionnel",
+          "details": "Mentionne Cotonou/Caboma et Cotonou/Akpakpa; disciplines et contact général.",
+          "reliability": "Élevée pour l’existence des sites; coordonnées physiques d’Akpakpa à préciser."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-007",
+      "name": "École Supérieure d’Administration et d’Économie (ESAE)",
+      "campus": "Gbédjromèdé",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Gbédjromèdé",
+      "address": "Quartier Gbédjromèdé, 3e rue à droite après le carrefour Le Jadore vers la BIBE Jéricho, Cotonou",
+      "domains": "Administration; économie; journalisme; métiers de l’audiovisuel; informatique",
+      "site": "https://www.esae.bj/",
+      "phone": "+229 90 93 65 21 / 98 98 14 00",
+      "src": "SRC-012",
+      "verify": "Partielle — site d’enseignement et adresse publiés par ESAE.",
+      "comments": "L’ESAE annonce plusieurs sites dans Cotonou; effectifs non publiés dans les sources consultées.",
+      "sources": [
+        {
+          "id": "SRC-012",
+          "title": "ESAE — rentrée et sites de formation (2025)",
+          "url": "https://www.esae.bj/uni/public/actualites/rentree-academique-a-l-esae-ta-nouvelle-vie-commence-ici",
+          "type": "Site institutionnel",
+          "details": "Confirme ESAE Gbédjromèdé et ESAE Akpakpa/Lomnava à Cotonou; adresse et contacts publics.",
+          "reliability": "Élevée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-008",
+      "name": "École Supérieure d’Administration et d’Économie (ESAE)",
+      "campus": "Akpakpa / Lomnava",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Akpakpa-Lomnava",
+      "address": "Akpakpa-Lomnava, rue de l’ancienne Ambassade de Cuba, Cotonou",
+      "domains": "Administration; économie; journalisme; métiers de l’audiovisuel; informatique",
+      "site": "https://www.esae.bj/",
+      "phone": "+229 52 88 33 33",
+      "src": "SRC-012",
+      "verify": "Partielle — adresse publiée par ESAE; résultat Maps/GPS à confirmer.",
+      "comments": "Campus distinct de Gbédjromèdé; ne pas fusionner les sites ESAE.",
+      "sources": [
+        {
+          "id": "SRC-012",
+          "title": "ESAE — rentrée et sites de formation (2025)",
+          "url": "https://www.esae.bj/uni/public/actualites/rentree-academique-a-l-esae-ta-nouvelle-vie-commence-ici",
+          "type": "Site institutionnel",
+          "details": "Confirme ESAE Gbédjromèdé et ESAE Akpakpa/Lomnava à Cotonou; adresse et contacts publics.",
+          "reliability": "Élevée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-009",
+      "name": "Haute École de Commerce et de Management (HECM)",
+      "campus": "Jéricho — siège",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Jéricho",
+      "address": "Vons ORCA Déco, Jéricho, Cotonou",
+      "domains": "Commerce; gestion; management",
+      "site": "https://hecm-afrique.net/campus.php",
+      "phone": "+229 01 21 32 48 89 / 01 95 42 41 71",
+      "src": "SRC-013",
+      "verify": "Partielle — campus Jéricho déclaré par HECM; point précis à confirmer.",
+      "comments": "L’adresse postale officielle est générique; éviter de saisir un point précis sans vérifier la fiche Maps.",
+      "sources": [
+        {
+          "id": "SRC-013",
+          "title": "HECM — campus officiels",
+          "url": "https://hecm-afrique.net/campus.php",
+          "type": "Site institutionnel",
+          "details": "Confirme les campus de Cotonou/Jéricho et Cotonou/Akpakpa. Le site mentionne également Atrokpocodji, séparé ici car la commune est incertaine.",
+          "reliability": "Élevée pour les deux campus; adresse précise à confirmer."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-010",
+      "name": "Haute École de Commerce et de Management (HECM)",
+      "campus": "Akpakpa",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Akpakpa",
+      "address": "Campus Akpakpa, Cotonou — adresse physique détaillée à confirmer",
+      "domains": "Commerce; gestion; management",
+      "site": "https://hecm-afrique.net/campus.php",
+      "phone": "+229 01 63 63 05 60 / 01 63 63 05 59",
+      "src": "SRC-013",
+      "verify": "Partielle — campus Akpakpa déclaré par HECM; adresse/coordonnées à vérifier.",
+      "comments": "Atrokpocodji est laissé hors base principale, car une source MESRS le situe à Abomey-Calavi.",
+      "sources": [
+        {
+          "id": "SRC-013",
+          "title": "HECM — campus officiels",
+          "url": "https://hecm-afrique.net/campus.php",
+          "type": "Site institutionnel",
+          "details": "Confirme les campus de Cotonou/Jéricho et Cotonou/Akpakpa. Le site mentionne également Atrokpocodji, séparé ici car la commune est incertaine.",
+          "reliability": "Élevée pour les deux campus; adresse précise à confirmer."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-011",
+      "name": "École Supérieure de Gestion d’Informatique et des Sciences (ESGIS Bénin)",
+      "campus": "Jéricho",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Jéricho",
+      "address": "Boulevard de l’Ouémé, Jéricho, Cotonou",
+      "domains": "Gestion; comptabilité; informatique; réseaux et télécommunications; transport et logistique",
+      "site": "https://www.esgis.bj/",
+      "email": "esgis.benin@esgis.org",
+      "phone": "+229 61 27 13 13",
+      "src": "SRC-014",
+      "verify": "Partielle — adresse officielle publiée; GPS et fiche Maps à confirmer.",
+      "comments": "ESGIS multi-pays; seule l’adresse du campus béninois de Cotonou est reprise.",
+      "sources": [
+        {
+          "id": "SRC-014",
+          "title": "ESGIS Bénin — contact officiel",
+          "url": "https://www.esgis.bj/contact",
+          "type": "Site institutionnel",
+          "details": "Adresse Bd de l’Ouémé, Jéricho, Cotonou; email et téléphone.",
+          "reliability": "Élevée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-012",
+      "name": "Université IRGIB AFRICA",
+      "campus": "Cadjèhoun / Cocotiers — siège",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "Cadjèhoun-Cocotiers",
+      "address": "Rue 1886, derrière l’immeuble Air France, route de l’aéroport, Cotonou",
+      "domains": "Sciences; biotechnologies; ingénierie; télécommunications; gestion",
+      "site": "https://irgibafrica.university/",
+      "email": "contact@irgibafrica.university",
+      "phone": "+229 01 99 19 00 85",
+      "src": "SRC-015",
+      "verify": "Partielle — adresse du siège publiée par IRGIB Africa; point Maps/GPS à confirmer.",
+      "comments": "Le site actuel distingue le siège à Cotonou et des centres d’application dans d’autres communes.",
+      "sources": [
+        {
+          "id": "SRC-015",
+          "title": "IRGIB Africa — contact et sites officiels",
+          "url": "https://irgibafrica.university/contact.html",
+          "type": "Site institutionnel",
+          "details": "Siège Rue 1886, derrière immeuble Air France, Cotonou; centre Akpakpa; email et téléphone.",
+          "reliability": "Élevée pour le siège; adresse précise du centre Akpakpa à confirmer."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-013",
+      "name": "Université IRGIB AFRICA",
+      "campus": "Akpakpa — centre d’application",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "Akpakpa / Unicomer",
+      "address": "Rue 1886, en face du stade René Pleven, Akpakpa-Unicomer, Cotonou",
+      "lat": 6.36503,
+      "lon": 2.45172,
+      "domains": "Sciences et technologies; activités du centre à confirmer",
+      "site": "https://irgibafrica.university/contact.html",
+      "email": "contact@irgibafrica.university",
+      "phone": "+229 01 96 17 19 10",
+      "src": "SRC-031",
+      "verify": "Partielle — centre Akpakpa confirmé par IRGIB; point cartographique secondaire, fiche Google Maps non contrôlée.",
+      "comments": "Le point se trouve près du stade René Pleven; il s’agit du centre Akpakpa/Unicomer, pas du siège de la route de l’aéroport.",
+      "sources": [
+        {
+          "id": "SRC-031",
+          "title": "IRGIB Africa — centre Akpakpa / Unicomer",
+          "url": "https://ceetyboy.com/fr/cotonou/irgib-africa-university-aui4",
+          "type": "Répertoire cartographique; adresse croisée avec le contact officiel",
+          "details": "Point cartographique 6.36503, 2.45172; repère Stade René Pleven à 320 m; adresse Akpakpa/Unicomer recoupée avec l’école.",
+          "reliability": "Moyenne — point secondaire, campus Akpakpa confirmé par IRGIB."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-014",
+      "name": "École Supérieure de Management (ESM-Bénin)",
+      "campus": "Kouhounou — siège",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Kouhounou",
+      "address": "En face du stade de l’Amitié Général Mathieu Kérékou, Cotonou",
+      "domains": "Gestion; médias; logistique; banque-finance; ressources humaines; sciences juridiques et politiques",
+      "site": "https://esm-benin.com/",
+      "email": "contact@esm-benin.com",
+      "phone": "+229 01 97 30 84 84",
+      "src": "SRC-016",
+      "verify": "Partielle — siège déclaré par l’ESM-Bénin; résultat Maps/GPS à confirmer.",
+      "comments": "Les sites nommés séparément par l’établissement sont traités séparément uniquement si une adresse de campus peut être vérifiée.",
+      "sources": [
+        {
+          "id": "SRC-016",
+          "title": "ESM-Bénin — sites et formations",
+          "url": "https://esm-benin.com/",
+          "type": "Site institutionnel",
+          "details": "Confirme le siège à Kouhounou, Cotonou et une liste de sites comprenant Akpakpa; email/téléphone.",
+          "reliability": "Élevée pour l’existence des sites; adresse Akpakpa à préciser."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-015",
+      "name": "Institut Supérieur de Management Adonaï (ISM Adonaï)",
+      "campus": "Saint-Jean",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Saint-Jean",
+      "address": "6.36847, 2.41529",
+      "lat": 6.36847,
+      "lon": 2.41529,
+      "domains": "Comptabilité; banque-finance; droit commercial; informatique; gestion des ressources humaines; management",
+      "site": "https://www.ismadonai.net/fr/",
+      "src": "SRC-032",
+      "verify": "Partielle — adresse descriptive remplacée dans le champ de géocodage par des coordonnées GPS concordantes; fiche Google Maps non contrôlée.",
+      "comments": "Adresse physique : C/904, von derrière la Gazette du Golfe, Saint-Jean, Cotonou. Coordonnées de la fiche cartographique ISM Adonaï (OSM way 797637916), cohérentes avec Saint-Jean.",
+      "sources": [
+        {
+          "id": "SRC-032",
+          "title": "ISM Adonaï — position cartographique OpenStreetMap",
+          "url": "https://mapcarta.com/fr/W797637916",
+          "type": "OpenStreetMap / Mapcarta; adresse croisée avec WHED et GoAfrica",
+          "details": "Point du campus à 6.36847, 2.41529; adresse C/904, Saint-Jean, derrière la Gazette du Golfe.",
+          "reliability": "Moyenne — point cartographique concordant avec les adresses publiées."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-016",
+      "name": "Institut International de Management de Cotonou (IIM Cotonou)",
+      "campus": "Immeuble Nina Mèches",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "À préciser",
+      "address": "Immeuble « Nina Mèches », Cotonou",
+      "domains": "Gestion; finance; comptabilité; communication; marketing; ressources humaines",
+      "site": "https://iim-cotonou.com/",
+      "email": "Cotonouiim@gmail.com",
+      "phone": "+229 01 62 18 07 07",
+      "src": "SRC-018",
+      "verify": "Partielle — adresse institutionnelle au niveau du bâtiment; rue et GPS à confirmer.",
+      "comments": "Résultats DECSUP 2026 pour IIM Cotonou consultés; adresse de l’immeuble à préciser avant marqueur.",
+      "sources": [
+        {
+          "id": "SRC-018",
+          "title": "IIM Cotonou — fiche WHED/IAU",
+          "url": "https://whed.net/institutions/IAU-024554",
+          "type": "Répertoire universitaire international",
+          "details": "Adresse à l’immeuble Nina Mèches, Cotonou; statut privé et domaines.",
+          "reliability": "Élevée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-017",
+      "name": "Institut Supérieur de Communication et de Gestion (ISCG-Bénin)",
+      "campus": "Rue 1142 — siège",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "À préciser",
+      "address": "Rue 1142, Cotonou",
+      "domains": "Communication; gestion; technologie; droit; économie; informatique",
+      "site": "https://www.iscg.edu.bj/",
+      "src": "SRC-019",
+      "verify": "Partielle — rue déclarée par WHED; quartier, porte et coordonnées à confirmer.",
+      "comments": "Une annexe « Le Bélier » est également signalée par WHED mais n’est pas ajoutée sans adresse actuelle fiable.",
+      "sources": [
+        {
+          "id": "SRC-019",
+          "title": "ISCG-Bénin — fiche WHED/IAU",
+          "url": "https://whed.net/detail_institution.php?KDo2MF0sQzxQLCNEYApgCg=%3D",
+          "type": "Répertoire universitaire international",
+          "details": "Adresse Rue 1142, Cotonou; statut privé; site annexe signalé séparément.",
+          "reliability": "Élevée pour le siège; annexe non cartographiée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-018",
+      "name": "École Supérieure de Gestion et de Technologie (ESGT-Bénin)",
+      "campus": "Campus Cotonou — 8e arrondissement",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "arr": "8e arrondissement",
+      "quartier": "Vèdoko / CICA Toyota",
+      "address": "Campus de Cotonou, voie bitumée près du carrefour CICA-Toyota; siège déclaré à Cotonou, 8e arrondissement",
+      "lat": 6.3769722,
+      "lon": 2.3946667,
+      "domains": "Gestion; technologie; informatique; réseaux; gestion de projets",
+      "site": "https://esgtbenin.com/",
+      "phone": "+229 01 96 82 81 63 / 01 95 00 23 43",
+      "src": "SRC-020",
+      "verify": "Partielle — coordonnées et commune publiées par ESGT-Bénin; placement Google Maps non contrôlé.",
+      "comments": "Latitude/longitude converties depuis 6°22'37.1\"N, 2°23'40.8\"E sur la page campus officielle; vérifier la position du campus avant import.",
+      "sources": [
+        {
+          "id": "SRC-020",
+          "title": "ESGT-Bénin — campus officiel",
+          "url": "https://esgtbenin.com/campus-information/",
+          "type": "Site institutionnel",
+          "details": "Confirme campus Cotonou dans le 8e arrondissement, formations et coordonnées GPS affichées (6°22'37.1\"N, 2°23'40.8\"E).",
+          "reliability": "Élevée; GPS transcrit depuis le site officiel, à confirmer sur Google Maps."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-019",
+      "name": "Université Polytechnique Internationale Obiang Nguema Mbasogo (UPI-ONM)",
+      "campus": "Fidjrossè Fiyégnon 1",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "Fidjrossè",
+      "address": "Von Houdou Ali, carré 1082, en face de l’ABERME, Fidjrossè Fiyégnon 1, Cotonou — code Plus 9935+W86",
+      "lat": 6.3526065,
+      "lon": 2.3575791,
+      "domains": "Droit; informatique; réseaux et télécommunications; transport et logistique; gestion",
+      "site": "https://www.upi-onm.com/",
+      "phone": "+229 01 98 70 00 00 / 01 61 00 35 35",
+      "src": "SRC-033",
+      "verify": "Partielle — adresse campus et code Plus publiés; coordonnées calculées depuis le code Plus, fiche Google Maps non contrôlée.",
+      "comments": "Le centre de la cellule du code Plus 9935+W86 a été converti en GPS; confirmer le point visuellement dans Google Maps.",
+      "sources": [
+        {
+          "id": "SRC-033",
+          "title": "UPI-ONM — adresse et code Plus",
+          "url": "https://www.africabizinfo.com/fr-BJ/upi-onm-98-70-00-00",
+          "type": "Annuaire cartographique",
+          "details": "Adresse Fidjrossè Fiyégnon 1, von Houdou Ali, carré 1082, en face de l’ABERME; code Plus 9935+W86, Cotonou. Coordonnées calculées depuis le code Plus.",
+          "reliability": "Moyenne — code Plus publié pour la fiche UPI-ONM; position à vérifier visuellement."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-020",
+      "name": "Pigier-Bénin",
+      "campus": "Agontinkon-Ayidoté",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Agontinkon-Ayidoté",
+      "address": "Carré 1270, rue 320, Agontinkon-Ayidoté, Cotonou",
+      "domains": "Gestion; sciences juridiques; technologie; réseaux et logiciels",
+      "site": "https://www.pigier-benin.com/",
+      "email": "contact@pigier-benin.com",
+      "phone": "+229 01 21 30 29 06 / 01 97 84 67 28",
+      "src": "SRC-022",
+      "verify": "Partielle — adresse officielle publiée par Pigier-Bénin; Maps/GPS à confirmer.",
+      "comments": "Le site de Calavi, ouvert en 2024-2025, est exclu car hors Cotonou.",
+      "sources": [
+        {
+          "id": "SRC-022",
+          "title": "Pigier-Bénin — contact et campus officiel",
+          "url": "https://www.pigier-benin.com/contact",
+          "type": "Site institutionnel",
+          "details": "Adresse Carré 1270, Rue 320 Agontinkon-Ayidoté, Cotonou; distingue le site de Calavi.",
+          "reliability": "Élevée."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-021",
+      "name": "Institut Supérieur des Métiers de l’Audiovisuel (ISMA)",
+      "campus": "Fidjrossè",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Fidjrossè",
+      "address": "Lot 1804, parcelle A, Fidjrossè, Cotonou",
+      "domains": "Audiovisuel; journalisme; réalisation; image; montage et postproduction; métiers du son",
+      "site": "https://isma-benin.org/",
+      "email": "info@isma-benin.org",
+      "phone": "+229 97 27 49 49 / 95 49 11 11",
+      "src": "SRC-024",
+      "verify": "Partielle — adresse issue du portail d’inscription; activité recoupée par DECSUP 2026; GPS à confirmer.",
+      "comments": "Confirmer le lien exact du site officiel et le point d’entrée du campus sur Google Maps.",
+      "sources": [
+        {
+          "id": "SRC-024",
+          "title": "ISMA — inscription/contact",
+          "url": "https://inscriptions.easylmd.net/isma",
+          "type": "Portail d’inscription utilisé par l’établissement",
+          "details": "Adresse Lot 1804, parcelle A, Fidjrossè; email et téléphones. La présence récente d’ISMA apparaît aussi dans la liste DECSUP 2026.",
+          "reliability": "Moyenne-élevée; point GPS à confirmer."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-022",
+      "name": "Institut Jean-Paul II",
+      "campus": "Cadjèhoun / rue 395",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Cadjèhoun",
+      "address": "Cadjèhoun, entre le CODIAM et le Collège Père Aupiais, Cotonou; repère secondaire 9C44+MG6, rue 395",
+      "domains": "Philosophie; théologie",
+      "site": "",
+      "email": "ijp2benin@gmail.com",
+      "phone": "+229 01 99 52 13 13 / 01 99 52 14 14",
+      "src": "SRC-025",
+      "verify": "Partielle — adresse de rentrée 2026 et examen DECSUP; code plus fourni par un répertoire cartographique, à confirmer.",
+      "comments": "La fiche Google Maps n’a pas été consultée directement; confirmer que le repère rue 395 correspond au siège actuel.",
+      "sources": [
+        {
+          "id": "SRC-025",
+          "title": "Institut Jean-Paul II — fiche de rentrée 2026",
+          "url": "https://test.synergieplus.net/annonce/institut-jean-paul-ii-cotonou",
+          "type": "Annonce institutionnelle / rentrée",
+          "details": "Siège Cadjèhoun, Cotonou; adresse, contacts et rentrée 2026-2027. Présence d’examens 2026 à croiser sur DECSUP.",
+          "reliability": "Moyenne; confirmer auprès de l’institution."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-023",
+      "name": "La Nouvelle École des Métiers (LaNEM)",
+      "campus": "Ménontin",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "Ménontin",
+      "address": "Quartier Ménontin, rue de l’A.B.S.S.A, Cotonou, près de Canal 3 Bénin",
+      "domains": "Informatique; numérique; métiers et technologies du numérique",
+      "site": "https://www.lanem.bj/",
+      "phone": "+229 01 54 54 50 54",
+      "src": "SRC-026",
+      "verify": "Partielle — existence, formation et adresse publiées par LaNEM; autorisation MESRS à recouper indépendamment.",
+      "comments": "Le site de LaNEM affirme une autorisation MESRS; cette autorisation n’a pas été retrouvée dans une source indépendante consultée.",
+      "sources": [
+        {
+          "id": "SRC-026",
+          "title": "LaNEM — contacts officiels",
+          "url": "https://www.lanem.bj/contacts/",
+          "type": "Site institutionnel",
+          "details": "Adresse Quartier Menontin, rue de l’A.B.S.S.A, Cotonou; téléphone public; formations numériques.",
+          "reliability": "Élevée pour l’adresse déclarée; statut MESRS non recoupé ici."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-024",
+      "name": "Centre de Recherche et de Formation en Matière de Population (CEFORP-UAC)",
+      "campus": "Site de Cotonou — cours partiellement délocalisés",
+      "type": "École / Institut public",
+      "status": "Public",
+      "quartier": "Cotonou — quartier/porte à préciser",
+      "address": "Cotonou — adresse physique précise non publiée dans l’annuaire UAC; certains cours ont été transférés au campus principal d’Abomey-Calavi",
+      "mapQuery": "Centre de Recherche et de Formation en Matière de Population CEFORP UAC Cotonou Benin",
+      "domains": "Démographie; population; recherche et formation",
+      "site": "https://ceforp.uac.bj/",
+      "src": "SRC-034",
+      "verify": "Partielle — l’annuaire UAC 2024-2025 situe le CEFORP parmi les entités de Cotonou et indique le déplacement de certains cours vers Abomey-Calavi; adresse bâtiment/GPS non établie.",
+      "comments": "Dénomination développée retenue selon la correction de l’utilisateur. Ne pas placer un point avant confirmation du site actuel à Cotonou.",
+      "sources": [
+        {
+          "id": "SRC-034",
+          "title": "UAC — Annuaire statistique 2024-2025",
+          "url": "https://recherche-universitaire.uac.bj/wp-content/uploads/2026/01/Annuaire_Statistiques_UAC_2024_2025_en_Redaction_31_12_2025.pdf",
+          "type": "Université publique / annuaire officiel",
+          "details": "Entités UAC et localisations par centre universitaire; CEFORP a déplacé certains cours de Cotonou vers le campus principal d’Abomey-Calavi. Source utilisée pour confirmer les activités à Cotonou et qualifier la localisation partielle du CEFORP.",
+          "reliability": "Élevée pour l’appartenance et le centre universitaire déclaré; adresse de bâtiment non fournie."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-025",
+      "name": "Chaire OMC Commerce International et Développement Inclusif (COMCCIDI-UAC)",
+      "campus": "Campus de Cotonou — quartier Habitat annoncé",
+      "type": "École / Institut public",
+      "status": "Public",
+      "quartier": "Akpakpa / Habitat — à confirmer",
+      "address": "Campus de Cotonou; quartier Habitat, Akpakpa indiqué dans une source secondaire; adresse actuelle exacte à confirmer",
+      "mapQuery": "Chaire OMC COMCCIDI UAC Habitat Akpakpa Cotonou Benin",
+      "domains": "Commerce international; développement inclusif",
+      "src": "SRC-034",
+      "verify": "Partielle — annuaire UAC 2023-2024 indique Cotonou; aucune adresse actuelle institutionnelle assez précise pour géocoder.",
+      "comments": "L’annuaire 2024-2025 signale qu’aucun étudiant n’était inscrit sur la plateforme UAC en 2024-2025; activité et site opérationnel à confirmer.",
+      "sources": [
+        {
+          "id": "SRC-034",
+          "title": "UAC — Annuaire statistique 2024-2025",
+          "url": "https://recherche-universitaire.uac.bj/wp-content/uploads/2026/01/Annuaire_Statistiques_UAC_2024_2025_en_Redaction_31_12_2025.pdf",
+          "type": "Université publique / annuaire officiel",
+          "details": "Entités UAC et localisations par centre universitaire; CEFORP a déplacé certains cours de Cotonou vers le campus principal d’Abomey-Calavi. Source utilisée pour confirmer les activités à Cotonou et qualifier la localisation partielle du CEFORP.",
+          "reliability": "Élevée pour l’appartenance et le centre universitaire déclaré; adresse de bâtiment non fournie."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-026",
+      "name": "École Doctorale des Sciences Économiques et de Gestion (EDSEG-UAC)",
+      "campus": "Campus Universitaire de Cotonou — Gbégamey",
+      "type": "École / Institut public",
+      "status": "Public",
+      "quartier": "Gbégamey",
+      "address": "Campus universitaire de Cotonou, Gbégamey — porte précise à confirmer",
+      "mapQuery": "École Doctorale Sciences Économiques Gestion EDSEG UAC Gbégamey Cotonou Benin",
+      "domains": "Sciences économiques; gestion; recherche doctorale",
+      "src": "SRC-034",
+      "verify": "Partielle — annuaire UAC indique Cotonou; adresse d’un annuaire secondaire situe EDSEG au campus de Gbégamey; point précis non confirmé.",
+      "comments": "Ne pas confondre avec la FASEG située au campus d’Abomey-Calavi.",
+      "sources": [
+        {
+          "id": "SRC-034",
+          "title": "UAC — Annuaire statistique 2024-2025",
+          "url": "https://recherche-universitaire.uac.bj/wp-content/uploads/2026/01/Annuaire_Statistiques_UAC_2024_2025_en_Redaction_31_12_2025.pdf",
+          "type": "Université publique / annuaire officiel",
+          "details": "Entités UAC et localisations par centre universitaire; CEFORP a déplacé certains cours de Cotonou vers le campus principal d’Abomey-Calavi. Source utilisée pour confirmer les activités à Cotonou et qualifier la localisation partielle du CEFORP.",
+          "reliability": "Élevée pour l’appartenance et le centre universitaire déclaré; adresse de bâtiment non fournie."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-027",
+      "name": "École Doctorale des Sciences de la Santé (EDSS-UAC)",
+      "campus": "Campus FSS — Champ de foire",
+      "type": "École / Institut public",
+      "status": "Public",
+      "quartier": "Gbéto",
+      "address": "Campus de la FSS, Champ de foire, Cotonou — bureau EDSS à confirmer",
+      "mapQuery": "École Doctorale des Sciences de la Santé EDSS UAC FSS Cotonou Benin",
+      "domains": "Sciences de la santé; recherche doctorale",
+      "src": "SRC-034",
+      "verify": "Partielle — annuaire UAC indique Cotonou; point provisoire lié au campus FSS, bureau propre non localisé.",
+      "comments": "Le point, si utilisé, doit être celui du campus FSS et non une adresse supposée distincte.",
+      "sources": [
+        {
+          "id": "SRC-034",
+          "title": "UAC — Annuaire statistique 2024-2025",
+          "url": "https://recherche-universitaire.uac.bj/wp-content/uploads/2026/01/Annuaire_Statistiques_UAC_2024_2025_en_Redaction_31_12_2025.pdf",
+          "type": "Université publique / annuaire officiel",
+          "details": "Entités UAC et localisations par centre universitaire; CEFORP a déplacé certains cours de Cotonou vers le campus principal d’Abomey-Calavi. Source utilisée pour confirmer les activités à Cotonou et qualifier la localisation partielle du CEFORP.",
+          "reliability": "Élevée pour l’appartenance et le centre universitaire déclaré; adresse de bâtiment non fournie."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-028",
+      "name": "Institut National Médico-Sanitaire (INMeS-UAC)",
+      "campus": "Awanleko — avenue Jean-Paul II",
+      "type": "École / Institut public",
+      "status": "Public",
+      "quartier": "Awanleko",
+      "address": "Rue 395, avenue Jean-Paul II, Awanleko, Cotonou",
+      "mapQuery": "Institut National Médico-Sanitaire INMeS Rue 395 Avenue Jean-Paul II Cotonou Benin",
+      "domains": "Sciences infirmières; maïeutique; santé; formations de Licence et Master",
+      "site": "https://inmes.uac.bj/",
+      "email": "inmes.uac@uac.bj",
+      "phone": "+229 01 67 33 33 71",
+      "src": "SRC-038",
+      "verify": "Partielle — adresse, contacts et activité publiés par l’INMeS; coordonnées GPS et fiche Maps pas contrôlées.",
+      "comments": "La ligne quitte la liste non localisée : adresse actuelle trouvée sur le site institutionnel.",
+      "sources": [
+        {
+          "id": "SRC-038",
+          "title": "INMeS — site institutionnel actuel",
+          "url": "https://inmes.uac.bj/",
+          "type": "Site institutionnel UAC",
+          "details": "Adresse publiée : rue 395, avenue Jean-Paul II, Awanleko, Cotonou; contacts et formations actuels.",
+          "reliability": "Élevée pour l’adresse institutionnelle; coordonnées GPS à relever dans Maps."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-029",
+      "name": "École Supérieure d’Enseignement Professionnel Le Berger (ESEP Le Berger)",
+      "campus": "Akpakpa — rue 1210",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Akpakpa",
+      "address": "Rue 1210, Akpakpa, Cotonou — BP 05 794",
+      "mapQuery": "ESEP Le Berger Rue 1210 Akpakpa Cotonou Benin",
+      "site": "https://esepleberger.com/",
+      "email": "info@esepleberger.com",
+      "phone": "+229 01 97 72 47 43",
+      "src": "SRC-035",
+      "domains": "Enseignement supérieur professionnel; domaines à vérifier selon filières autorisées",
+      "verify": "Partielle — adresse de répertoire et adresse postale institutionnelle concordantes; point et fiche Google Maps non contrôlés.",
+      "comments": "La ligne quitte la liste non localisée : adresse de campus retrouvée.",
+      "sources": [
+        {
+          "id": "SRC-035",
+          "title": "ESEP Le Berger — fiche locale",
+          "url": "https://www.goafricaonline.com/bj/10455-esep-berger-enseignement-superieur-universite-cotonou-benin",
+          "type": "Annuaire professionnel",
+          "details": "Adresse Rue 1210, Akpakpa, Cotonou; adresse recoupée avec le site institutionnel et l’avis MESRS historique.",
+          "reliability": "Moyenne — adresse de répertoire; point et fiche Google Maps non vérifiés."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-030",
+      "name": "École Supérieure de Technologie et de Gestion (ESTG-Bénin)",
+      "campus": "Fidjrossè Kpota",
+      "type": "École / Institut privé",
+      "status": "Privé",
+      "quartier": "Fidjrossè Kpota",
+      "address": "397, Fidjrossè Kpota, Cotonou",
+      "mapQuery": "ESTG Benin 397 Fidjrosse Kpota Cotonou Benin",
+      "site": "https://estg-benin.com/",
+      "phone": "+229 01 62 79 10 10",
+      "src": "SRC-036",
+      "verify": "Partielle — adresse publiée par l’annuaire; nom recensé au portail DECSUP 2026; point Maps non contrôlé.",
+      "comments": "La ligne quitte la liste non localisée : adresse de campus retrouvée.",
+      "sources": [
+        {
+          "id": "SRC-036",
+          "title": "ESTG — fiche locale",
+          "url": "https://www.goafricaonline.com/bj/437255-estg-enseignement-superieur-universite-cotonou-benin",
+          "type": "Annuaire professionnel",
+          "details": "Adresse 397, Fidjrossè Kpota, Cotonou et contacts publics; activité de l’établissement recoupée dans le portail DECSUP 2026.",
+          "reliability": "Moyenne — adresse de répertoire; point et fiche Google Maps non vérifiés."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-031",
+      "name": "Hill-City University Benin (HCUB)",
+      "campus": "Akpakpa — rue 1084",
+      "type": "Université privée",
+      "status": "Privé",
+      "quartier": "Akpakpa / Sodjeatinme",
+      "address": "Route du Ministre de la Santé, rue 1084, derrière la Sobebra, Akpakpa, Cotonou",
+      "mapQuery": "Hill-City University Benin HCUB Rue 1084 Sobebra Akpakpa Cotonou",
+      "site": "https://hillcityuniversity.org/",
+      "phone": "+229 01 97 59 85 98",
+      "src": "SRC-037",
+      "verify": "Partielle — adresse de répertoire localisée; activité et statut actuels à revalider; point Maps non contrôlé.",
+      "comments": "La ligne quitte la liste non localisée : adresse précise retrouvée dans un répertoire local.",
+      "sources": [
+        {
+          "id": "SRC-037",
+          "title": "HCUB — fiche locale",
+          "url": "https://www.goafricaonline.com/bj/437253-hcub-enseignement-superieur-univeersite-cotonou-benin",
+          "type": "Annuaire professionnel",
+          "details": "Route du Ministre de la Santé, rue 1084, derrière la Sobebra, Akpakpa, Cotonou; contacts publics.",
+          "reliability": "Moyenne — adresse de répertoire; statut et activité actuels à revalider."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-032",
+      "name": "École Supérieure Panafricaine de Management Appliqué (ESPAM Formation)",
+      "campus": "Akpakpa — Zone d’Ambassade",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "Akpakpa",
+      "address": "Zone d’Ambassade, à côté de l’Hôtel Paloma, Akpakpa, Cotonou",
+      "mapQuery": "ESPAM Formation Zone Ambassade Hotel Paloma Akpakpa Cotonou Benin",
+      "phone": "+229 01 98 86 02 22",
+      "src": "SRC-039",
+      "verify": "Partielle — adresse fournie par un annuaire de formation et présence au portail DECSUP; statut institutionnel actuel à revalider.",
+      "comments": "Adresse suffisante pour lancer une recherche Maps; la fiche et le point doivent être confirmés.",
+      "sources": [
+        {
+          "id": "SRC-039",
+          "title": "ESPAM Formation — fiche locale",
+          "url": "https://www.goafricaonline.com/bj/annuaire/formation-management?p=5",
+          "type": "Annuaire professionnel de formation",
+          "details": "Adresse publiée : Zone d’Ambassade, à côté de l’Hôtel Paloma, Akpakpa, Cotonou; participation DECSUP à recouper.",
+          "reliability": "Moyenne — adresse de répertoire; point Google Maps non vérifié."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-033",
+      "name": "École Supérieure des Télécommunications du Bénin (ESTB)",
+      "campus": "PK3 — N’venamédé",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "N’venamédé / PK3",
+      "address": "PK3, N’venamédé, Cotonou",
+      "mapQuery": "Ecole Superieure des Telecommunications du Benin ESTB PK3 Nvenamede Cotonou",
+      "phone": "+229 01 21 33 03 33",
+      "src": "SRC-040",
+      "verify": "Partielle — adresse présente dans un annuaire local; activité et statut actuels à confirmer.",
+      "comments": "L’adresse sort l’établissement de la catégorie « sans adresse », mais n’établit pas à elle seule son fonctionnement actuel.",
+      "sources": [
+        {
+          "id": "SRC-040",
+          "title": "ESTB — annuaire d’enseignement supérieur",
+          "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite?p=2",
+          "type": "Annuaire professionnel",
+          "details": "Adresse publiée : PK3, N’venamédé, Cotonou; activité actuelle à confirmer.",
+          "reliability": "Moyenne-faible — annuaire; actualité à revalider."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-034",
+      "name": "École Supérieure d’Expertise Comptable (ESEC)",
+      "campus": "Sikècodji — enceinte ENEAM",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "Sikècodji / Wloguédé",
+      "address": "Rue Wloguédé, enceinte de l’ENEAM, Sikècodji, Cotonou",
+      "mapQuery": "ESEC Ecole Superieure Expertise Comptable Rue Wloguede enceinte ENEAM Cotonou",
+      "phone": "+229 01 64 94 97 97",
+      "src": "SRC-041",
+      "verify": "Partielle — adresse présente dans l’annuaire; le portail DECSUP 2026 comporte un dossier ESEC; point Maps et activité de campus à confirmer.",
+      "comments": "Ne pas assimiler l’adresse de l’ENEAM à un point distinct sans confirmer l’entrée exacte de l’ESEC.",
+      "sources": [
+        {
+          "id": "SRC-041",
+          "title": "ESEC — fiche locale",
+          "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite?p=2",
+          "type": "Annuaire professionnel",
+          "details": "Rue Wloguédé, enceinte de l’ENEAM, Sikècodji, Cotonou.",
+          "reliability": "Moyenne — adresse de répertoire; activité actuelle à confirmer."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-035",
+      "name": "Institut Supérieur de Formation Professionnelle (ISFOP)",
+      "campus": "Ciné Concorde — site principal déclaré",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "À préciser",
+      "address": "C/4, derrière la pharmacie Ciné Concorde, Cotonou",
+      "mapQuery": "ISFOP Institut Superieur Formation Professionnelle C4 Pharmacie Cine Concorde Cotonou",
+      "phone": "+229 01 21 30 36 18",
+      "src": "SRC-042",
+      "verify": "Contradictoire — fiche locale donne C/4 derrière Ciné Concorde et signale une succursale avenue Quenum à Saint-Jean.",
+      "comments": "Garder les deux campus à comparer; ne pas placer de marqueur unique avant confirmation du site actif.",
+      "sources": [
+        {
+          "id": "SRC-042",
+          "title": "ISFOP — fiche locale",
+          "url": "https://www.goafricaonline.com/bj/11328-isfop-enseignement-superieur-universite-cotonou-benin",
+          "type": "Annuaire professionnel",
+          "details": "Adresse C/4, derrière la pharmacie Ciné Concorde, Cotonou; une autre fiche signale une succursale avenue Quenum à Saint-Jean.",
+          "reliability": "Moyenne — deux sites/entrées possibles; déterminer le campus actif avant pointage."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-036",
+      "name": "Esperanza University",
+      "campus": "Wlacodji — siège déclaré",
+      "type": "Université privée",
+      "status": "À vérifier",
+      "quartier": "Wlacodji",
+      "address": "Derrière la Direction Générale de Société Générale Bénin, en face du restaurant Berlin, Wlacodji, Cotonou",
+      "mapQuery": "Esperanza University Wlacodji Cotonou Benin Berlin restaurant",
+      "phone": "+229 01 66 11 65 26",
+      "src": "SRC-043",
+      "verify": "Partielle — adresse et succursale de Missèbo annoncées par l’annuaire; agrément et sites actuels à recouper au MESRS.",
+      "comments": "Le nom figure dans le portail DECSUP 2026. Point Maps non contrôlé.",
+      "sources": [
+        {
+          "id": "SRC-043",
+          "title": "ESPERANZA University — fiche locale",
+          "url": "https://www.goafricaonline.com/bj/406927-esperanza-enseignement-superieur-universite-cotonou-benin",
+          "type": "Annuaire professionnel",
+          "details": "Adresse principale Wlacodji, derrière la Direction Générale de Société Générale Bénin, en face du restaurant Berlin; succursale Rue des Cheminots, Missèbo.",
+          "reliability": "Moyenne — deux sites déclarés; à valider avec l’établissement et Maps."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-037",
+      "name": "École des Sciences Techniques Industrielles du Bénin (ESTIB)",
+      "campus": "Akpakpa — Dégakon",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "Dégakon / Akpakpa",
+      "address": "Dégakon, à côté de la station JNP, Akpakpa, Cotonou",
+      "mapQuery": "ESTIB Ecole Sciences Techniques Industrielles Benin Degakon station JNP Akpakpa",
+      "phone": "+229 01 51 22 65 56",
+      "src": "SRC-044",
+      "verify": "À vérifier — adresse de répertoire disponible, mais qualification d’enseignement supérieur et statut MESRS incertains.",
+      "comments": "Piste incluse pour ne pas la perdre; vérifier le périmètre « supérieur » avant comptage ou carte définitive.",
+      "sources": [
+        {
+          "id": "SRC-044",
+          "title": "ESTIB — annuaire d’enseignement supérieur",
+          "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite",
+          "type": "Annuaire professionnel",
+          "details": "Dégakon, à côté de la station JNP, Akpakpa, Cotonou; activités décrites comme formations techniques et professionnelles.",
+          "reliability": "Moyenne-faible — présence annoncée; vérifier si relève bien du périmètre de l’enseignement supérieur."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-038",
+      "name": "IUMA University",
+      "campus": "Fifadji — en allant vers Zogbo",
+      "type": "Université privée",
+      "status": "À vérifier",
+      "quartier": "Fifadji",
+      "address": "Fifadji, 2e rue à gauche après le pont en allant vers Zogbo, Cotonou",
+      "mapQuery": "IUMA University Fifadji Cotonou Benin",
+      "phone": "+229 01 66 20 77 43",
+      "src": "SRC-047",
+      "verify": "Partielle — adresse trouvée dans un annuaire local; statut et dossier d’agrément actuels à confirmer.",
+      "comments": "Cette adresse retrouvée est transférée de la liste de suivi à la base principale; point Google Maps non contrôlé.",
+      "sources": [
+        {
+          "id": "SRC-047",
+          "title": "GoAfrica Online — annuaire enseignement supérieur au Bénin",
+          "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite",
+          "type": "Annuaire professionnel",
+          "details": "Source de découverte des établissements, adresses locales et contacts; entrées parfois anciennes, hors périmètre ou classées trop largement.",
+          "reliability": "Moyenne à faible selon la fiche; ne vaut pas confirmation MESRS."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-039",
+      "name": "Institut Supérieur FOPASE (IS-FOPASE)",
+      "campus": "Gbèdjromèdé — immeuble IS-FOPASE",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "Gbèdjromèdé",
+      "address": "Lot 1076, immeuble IS-FOPASE, Gbèdjromèdé, Cotonou",
+      "mapQuery": "Institut Superieur FOPASE IS-FOPASE Lot 1076 Gbedjromede Cotonou",
+      "phone": "+229 01 21 32 47 24",
+      "src": "SRC-047",
+      "verify": "Partielle — adresse de répertoire disponible; activité actuelle et dénomination au portail MESRS à rapprocher.",
+      "comments": "Adresse retrouvée; fiche Google Maps et statut actuel non vérifiés.",
+      "sources": [
+        {
+          "id": "SRC-047",
+          "title": "GoAfrica Online — annuaire enseignement supérieur au Bénin",
+          "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite",
+          "type": "Annuaire professionnel",
+          "details": "Source de découverte des établissements, adresses locales et contacts; entrées parfois anciennes, hors périmètre ou classées trop largement.",
+          "reliability": "Moyenne à faible selon la fiche; ne vaut pas confirmation MESRS."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-040",
+      "name": "Institut Supérieur d’Expertise et de Gestion (ISEG)",
+      "campus": "Gbèdjromèdé — von Golgotha",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "Gbèdjromèdé",
+      "address": "Lot 1074E, von Golgotha, à côté du cabinet E2CG, Gbèdjromèdé, Cotonou",
+      "mapQuery": "Institut Superieur Expertise Gestion ISEG Lot 1074E von Golgotha Gbedjromede Cotonou",
+      "phone": "+229 01 21 32 20 23",
+      "src": "SRC-047",
+      "verify": "Partielle — adresse trouvée dans un annuaire; activité actuelle et statut à confirmer.",
+      "comments": "Adresse retrouvée; fiche Google Maps et statut actuel non vérifiés.",
+      "sources": [
+        {
+          "id": "SRC-047",
+          "title": "GoAfrica Online — annuaire enseignement supérieur au Bénin",
+          "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite",
+          "type": "Annuaire professionnel",
+          "details": "Source de découverte des établissements, adresses locales et contacts; entrées parfois anciennes, hors périmètre ou classées trop largement.",
+          "reliability": "Moyenne à faible selon la fiche; ne vaut pas confirmation MESRS."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-041",
+      "name": "Institut Universitaire Africain (IUA)",
+      "campus": "Gbégamey — adresse postale 12003",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "Gbégamey",
+      "address": "12003, Gbégamey, Cotonou",
+      "mapQuery": "Institut Universitaire Africain IUA 12003 Gbegamey Cotonou Benin",
+      "phone": "+229 01 94 65 82 26",
+      "src": "SRC-047",
+      "verify": "À vérifier — adresse postale/quartier retrouvée; emplacement physique, activité et statut à confirmer.",
+      "comments": "Ce candidat avait été classé non localisé malgré une adresse disponible; déplacé ici, mais l’adresse reste insuffisante pour un point fiable.",
+      "sources": [
+        {
+          "id": "SRC-047",
+          "title": "GoAfrica Online — annuaire enseignement supérieur au Bénin",
+          "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite",
+          "type": "Annuaire professionnel",
+          "details": "Source de découverte des établissements, adresses locales et contacts; entrées parfois anciennes, hors périmètre ou classées trop largement.",
+          "reliability": "Moyenne à faible selon la fiche; ne vaut pas confirmation MESRS."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    },
+    {
+      "id": "COT-042",
+      "name": "École Supérieure des Technologies Avancées et de Management (ESTAM)",
+      "campus": "Cotonou — adresse actuelle à départager",
+      "type": "École / Institut privé",
+      "status": "À vérifier",
+      "quartier": "Akpakpa / Dandji — à confirmer",
+      "address": "Adresse institutionnelle publiée : 6e rue à gauche près de Tunde Motors et de la station JNP, Cotonou; autre adresse publiée : n°246, route 1, jonction COLAS, avant carrefour Petete.",
+      "mapQuery": "ESTAM University Tunde Motors JNP Cotonou Benin",
+      "site": "https://www.estam-university.edu.bj/contact.html",
+      "email": "info@estamuniversity.edu.bj",
+      "phone": "+229 63 08 15 55 / 99 48 06 24",
+      "src": "SRC-046",
+      "verify": "Contradictoire — plusieurs adresses Akpakpa publiées; choisir le campus actif et le bon résultat avant coordonnées.",
+      "comments": "Adresses conservées ensemble pour éviter de fabriquer un point ou de compter un déménagement comme un campus supplémentaire.",
+      "sources": [
+        {
+          "id": "SRC-046",
+          "title": "ESTAM University — contact institutionnel",
+          "url": "https://www.estam-university.edu.bj/contact.html",
+          "type": "Site institutionnel",
+          "details": "Adresse publiée : sixième rue à gauche, près de Tunde Motors et de la station JNP, Cotonou; d’autres annuaires publient un repère COLAS/Petete, à rapprocher.",
+          "reliability": "Moyenne — libellés d’adresse divergents; position exacte à confirmer."
+        }
+      ],
+      "aiesec": {
+        "status": "Non documenté",
+        "note": ""
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "MIS-001",
+      "name": "École Supérieure Sainte Félicité (ESSF)",
+      "address": "Godomey, à 50 m de la route Cotonou-Calavi, en face de l’Église protestante et méthodiste; commune indiquée Abomey-Calavi.",
+      "sourceIds": [
+        "SRC-047"
+      ],
+      "reason": "La fiche locale situe le site à Godomey, donc hors de Cotonou; un signalement Akpakpa apparaît dans une autre source.",
+      "searchNotes": "Recherche de l’adresse, comparaison de sources; fiche Google Maps non ouverte.",
+      "nextStep": "Vérifier si un second campus Akpakpa existe et s’il est actif; garder le site Godomey hors Cotonou.",
+      "status": "Localisation hors Cotonou probable; second site à vérifier"
+    },
+    {
+      "id": "MIS-002",
+      "name": "Institut Supérieur de Communication et de Gestion (ISCG) — adresse Cocotomey",
+      "address": "Cocotomey, près de la Banque Atlantique / agence PADME selon annuaire; commune et campus à confirmer.",
+      "sourceIds": [
+        "SRC-047"
+      ],
+      "reason": "Une ancienne ligne de la base attribue Cotonou et rue 1142; un annuaire plus récent indique Cocotomey, généralement hors commune de Cotonou.",
+      "searchNotes": "Comparaison des adresses disponibles; Maps non consulté.",
+      "nextStep": "Confirmer la commune exacte et distinguer siège/annexe avant de compter le site.",
+      "status": "Adresse contradictoire — commune à vérifier"
+    },
+    {
+      "id": "MIS-003",
+      "name": "Institut Supérieur des Métiers des Énergies Renouvelables (ESMER)",
+      "address": "Rue à prolonger 3, Godomey, BP 071, Zogbo; commune indiquée Abomey-Calavi.",
+      "sourceIds": [
+        "SRC-047",
+        "SRC-045"
+      ],
+      "reason": "Adresse actuelle annoncée à Godomey, hors Cotonou; nom présent dans la liste de dossiers DECSUP 2026.",
+      "searchNotes": "Recherche d’adresse et croisement de répertoires; Maps non consulté.",
+      "nextStep": "Confirmer si ESMER a une annexe à Cotonou; sinon garder hors périmètre.",
+      "status": "Localisation hors Cotonou probable"
+    },
+    {
+      "id": "MIS-006",
+      "name": "Institut Régional Supérieur des Beaux-Arts, de la Culture et de la Communication (IRSBACCOM)",
+      "address": "2e arrondissement, quartier Ladji-Farani, Cotonou.",
+      "sourceIds": [
+        "SRC-047",
+        "SRC-045"
+      ],
+      "reason": "Localisation de quartier seulement; présence au portail DECSUP 2026, mais adresse de porte non établie.",
+      "searchNotes": "Recherche de localisation générale; Maps non consulté.",
+      "nextStep": "Préciser l’adresse et confirmer qu’il s’agit du même établissement que le dossier IRSBAC_COM.",
+      "status": "Quartier seulement — point à vérifier"
+    },
+    {
+      "id": "MIS-009",
+      "name": "Université des Sciences et Technologies du Bénin (USTB) et écoles affiliées",
+      "address": "Annuaire MESRS historique : plusieurs écoles localisées à Cotonou; campus et dénominations actuels à établir.",
+      "sourceIds": [
+        "SRC-047",
+        "SRC-048"
+      ],
+      "reason": "L’ancien annuaire regroupe différentes écoles sous USTB; risque de compter une université, ses composantes et des dénominations obsolètes comme des lieux distincts.",
+      "searchNotes": "Repérage dans annuaire MESRS historique; situation actuelle non établie.",
+      "nextStep": "Récupérer la liste MESRS actualisée, vérifier chaque composante et ne créer qu’un point par site réellement actif.",
+      "status": "Périmètre et sites à confirmer"
+    },
+    {
+      "id": "MIS-010",
+      "name": "École Supérieure d’Administration et de Gestion (ESAG AMEN)",
+      "address": "Cotonou mentionné dans la liste MESRS historique; adresse actuelle absente.",
+      "sourceIds": [
+        "SRC-048"
+      ],
+      "reason": "Nom présent dans la liste EPES historique; adresse et activité actuelles non vérifiées.",
+      "searchNotes": "Croisement de la liste ministérielle 2019 et du portail DECSUP 2026.",
+      "nextStep": "Confirmer présence au DECSUP actuel et obtenir adresse/site dans Maps.",
+      "status": "À vérifier — pas d’adresse actuelle fiable"
+    },
+    {
+      "id": "MIS-011",
+      "name": "École Supérieure d’Économie et de Gestion (ESEG)",
+      "address": "Cotonou mentionné dans la liste MESRS historique; adresse actuelle absente.",
+      "sourceIds": [
+        "SRC-048"
+      ],
+      "reason": "Nom présent dans une liste ministérielle historique; existence actuelle et éventuelle fusion/changement de nom non établis.",
+      "searchNotes": "Liste ministérielle historique consultée.",
+      "nextStep": "Vérifier la dénomination actuelle et le campus dans les sources MESRS/Maps.",
+      "status": "À vérifier — pas d’adresse actuelle fiable"
+    },
+    {
+      "id": "MIS-012",
+      "name": "École Supérieure d’Ingénierie du Commerce (ESIC)",
+      "address": "Cotonou mentionné dans la liste MESRS historique; adresse actuelle absente.",
+      "sourceIds": [
+        "SRC-048"
+      ],
+      "reason": "Nom historique sans localisation ou activité actuelle établie.",
+      "searchNotes": "Liste ministérielle historique consultée.",
+      "nextStep": "Rechercher le nom légal courant et l’adresse avant inclusion.",
+      "status": "À vérifier — pas d’adresse actuelle fiable"
+    },
+    {
+      "id": "MIS-013",
+      "name": "École Supérieure de Technologie IFFA (EST-IFFA)",
+      "address": "Cotonou mentionné dans la liste MESRS historique; adresse actuelle absente.",
+      "sourceIds": [
+        "SRC-048"
+      ],
+      "reason": "Nom historique sans adresse actuelle ni activité confirmée.",
+      "searchNotes": "Liste ministérielle historique consultée.",
+      "nextStep": "Vérifier statut et campus actuel dans le portail officiel et Maps.",
+      "status": "À vérifier — pas d’adresse actuelle fiable"
+    },
+    {
+      "id": "MIS-014",
+      "name": "École Supérieure des Sciences Appliquées et de Management Saint-Joseph (ESSAM-SJ)",
+      "address": "Cotonou mentionné dans la liste MESRS historique; adresse actuelle absente.",
+      "sourceIds": [
+        "SRC-048"
+      ],
+      "reason": "Établissement figurant dans une liste ancienne; statut actuel à confirmer.",
+      "searchNotes": "Liste ministérielle historique consultée.",
+      "nextStep": "Vérifier activité, adresse et commune avant ajout à la carte.",
+      "status": "À vérifier — pas d’adresse actuelle fiable"
+    },
+    {
+      "id": "MIS-015",
+      "name": "Institut Supérieur MatheFineco (IUM)",
+      "address": "Adresse répertoriée à Zopah, Abomey-Calavi, derrière l’hôpital de zone.",
+      "sourceIds": [
+        "SRC-047"
+      ],
+      "reason": "Adresse localisée hors de Cotonou; nom présent dans le portail DECSUP, mais la commune est extérieure au périmètre.",
+      "searchNotes": "Recherche d’adresse et comparaison communale.",
+      "nextStep": "Exclure du total Cotonou; vérifier s’il existe un autre site dans la commune.",
+      "status": "Hors Cotonou probable"
+    },
+    {
+      "id": "MIS-016",
+      "name": "Institut Supérieur Saint Paul de Tarse",
+      "address": "Zogbadjè, Abomey-Calavi.",
+      "sourceIds": [
+        "SRC-047",
+        "SRC-045"
+      ],
+      "reason": "Adresse hors de Cotonou; l’inclusion antérieure dans une recherche locale pourrait être une confusion avec la commune voisine.",
+      "searchNotes": "Recherche d’adresse.",
+      "nextStep": "Exclure du périmètre Cotonou sauf preuve d’un campus distinct.",
+      "status": "Hors Cotonou"
+    },
+    {
+      "id": "MIS-017",
+      "name": "Institut Supérieur de Formation des Éducateurs Spécialisés Laura Vicuña (ISFES-LV)",
+      "address": "Cotonou déclaré par le site de l’institut; adresse précise non établie dans cette recherche.",
+      "sourceIds": [
+        "SRC-045"
+      ],
+      "reason": "Site institutionnel confirme l’établissement et une implantation Cotonou, mais l’adresse physique n’a pas été trouvée ici.",
+      "searchNotes": "Site institutionnel et liste DECSUP 2026 consultés; Maps inaccessible.",
+      "nextStep": "Relever l’adresse sur la page Contact et comparer au résultat Maps.",
+      "status": "Cotonou déclaré — adresse à préciser"
+    },
+    {
+      "id": "MIS-018",
+      "name": "Institut Supérieur de Management et de Technologies Saint Salomon (ISMT Saint Salomon)",
+      "address": "Aucune adresse Cotonou suffisamment établie.",
+      "sourceIds": [
+        "SRC-045"
+      ],
+      "reason": "Le nom apparaît dans la liste DECSUP 2026, mais la commune et l’adresse du site ne sont pas établies.",
+      "searchNotes": "Portail DECSUP 2026 consulté; Maps inaccessible.",
+      "nextStep": "Identifier le campus béninois actuel et sa commune avant pointage.",
+      "status": "À vérifier"
+    },
+    {
+      "id": "MIS-019",
+      "name": "Institut Supérieur Golden Academy (ISGA)",
+      "address": "Aucune adresse Cotonou suffisamment établie.",
+      "sourceIds": [
+        "SRC-045"
+      ],
+      "reason": "Le nom apparaît au portail DECSUP; localisation et statut du site de Cotonou non confirmés.",
+      "searchNotes": "Portail DECSUP 2026 consulté; Maps inaccessible.",
+      "nextStep": "Chercher la localisation d’établissement et confirmer la commune.",
+      "status": "À vérifier"
+    },
+    {
+      "id": "MIS-020",
+      "name": "Institut Universitaire de Sciences Économiques et Biologiques Appliquées (IUSEBA)",
+      "address": "Aucune adresse Cotonou suffisamment établie.",
+      "sourceIds": [
+        "SRC-045"
+      ],
+      "reason": "Nom présent dans les dossiers DECSUP 2026; commune/site actuel inconnu.",
+      "searchNotes": "Portail DECSUP 2026 consulté; Maps inaccessible.",
+      "nextStep": "Confirmer établissement, adresse et site actif avant carte.",
+      "status": "À vérifier"
+    },
+    {
+      "id": "MIS-022",
+      "name": "Institut Universitaire Panafricain (IUP)",
+      "address": "Références institutionnelles le situant à Porto-Novo; présence historique d’une école de préparation à Cotonou à distinguer.",
+      "sourceIds": [
+        "SRC-045",
+        "SRC-048"
+      ],
+      "reason": "Risque de confusion entre le siège IUP/PN et une composante historique UPI-ONM/UPA.",
+      "searchNotes": "Comparaison des dénominations historiques; adresse actuelle non résolue.",
+      "nextStep": "Vérifier l’entité juridique et le campus actuel avant inclusion.",
+      "status": "Identité / commune à confirmer"
+    }
+  ],
+  "sources": {
+    "SRC-001": {
+      "id": "SRC-001",
+      "title": "MESRS / DECSUP — liste des candidats aux examens nationaux Licence/Master 2026",
+      "url": "https://decsup.bj/",
+      "type": "Ministère / portail officiel",
+      "details": "Confirme l’activité récente déclarée pour plusieurs EPES; ne prouve pas à elle seule un campus à Cotonou ni une accréditation de toutes les filières.",
+      "reliability": "Élevée pour l’existence d’une activité d’examen; moyenne pour le statut général."
+    },
+    "SRC-002": {
+      "id": "SRC-002",
+      "title": "MESRS — liste officielle des établissements privés (avis de 2019)",
+      "url": "https://enseignementsuperieur.gouv.bj/doc/LISTE_EPES_ACTUALISEE.pdf",
+      "type": "Ministère / document officiel",
+      "details": "Référence historique des avis d’agrément, régularisation et fermeture; document daté du 29 octobre 2019.",
+      "reliability": "Élevée pour l’état à la date du document; à revalider pour le statut actuel."
+    },
+    "SRC-003": {
+      "id": "SRC-003",
+      "title": "MESRS — annuaire statistique / implantation des établissements supérieurs (2014-2015)",
+      "url": "https://enseignementsuperieur.gouv.bj/uploads/documents_directory/4bf5d5a3f5d7c11451bb3bf034d2b654.pdf",
+      "type": "Ministère / document officiel",
+      "details": "Repérage historique des établissements et communes; utilisé comme piste, pas comme preuve d’activité actuelle.",
+      "reliability": "Élevée pour les données historiques; à revalider."
+    },
+    "SRC-004": {
+      "id": "SRC-004",
+      "title": "MESRS — organisation du Centre Universitaire de Cotonou (2011-2012)",
+      "url": "https://enseignementsuperieur.gouv.bj/uploads/documents_directory/c1cb3978a834feed233c3024a9a3497f.pdf",
+      "type": "Ministère / document officiel",
+      "details": "Mentionne notamment la FSS, l’ENEAM et l’INMeS dans le Centre Universitaire de Cotonou.",
+      "reliability": "Élevée pour l’implantation historique; localisation actuelle à confirmer."
+    },
+    "SRC-005": {
+      "id": "SRC-005",
+      "title": "ENEAM — site officiel",
+      "url": "https://eneam.uac.bj/",
+      "type": "Site institutionnel",
+      "details": "Adresse de contact à Gbégamey, Cotonou; domaines de formation en économie appliquée et management.",
+      "reliability": "Élevée."
+    },
+    "SRC-006": {
+      "id": "SRC-006",
+      "title": "FSS — contact officiel",
+      "url": "https://www.fss-cotonou.com/nous-contacter/",
+      "type": "Site institutionnel",
+      "details": "Adresse au Champ de foire, face à la place Cardinal Bernadin Gantin, Cotonou; téléphone et email publics.",
+      "reliability": "Élevée."
+    },
+    "SRC-007": {
+      "id": "SRC-007",
+      "title": "FSS — base de données des écoles de médecine (WDOMS)",
+      "url": "https://search.wdoms.org/home/SchoolDetail/F0000249",
+      "type": "Répertoire international spécialisé",
+      "details": "Confirme statut public et adresse postale à Cotonou.",
+      "reliability": "Élevée."
+    },
+    "SRC-008": {
+      "id": "SRC-008",
+      "title": "UCAO-UUC — site officiel et contact",
+      "url": "https://ucaobenin.org/",
+      "type": "Site institutionnel",
+      "details": "Unité universitaire de Cotonou; adresse Lot 246, rue de l’hôpital Saint Jean; formations et contacts.",
+      "reliability": "Élevée."
+    },
+    "SRC-009": {
+      "id": "SRC-009",
+      "title": "UCAO/UUC — fiche WHED/IAU",
+      "url": "https://whed.net/institutions/IAU-019515",
+      "type": "Répertoire universitaire international",
+      "details": "Confirme ville, statut privé, agrément déclaré et domaines d’études.",
+      "reliability": "Élevée."
+    },
+    "SRC-010": {
+      "id": "SRC-010",
+      "title": "UATM/GASA — fiche WHED/IAU",
+      "url": "https://whed.net/institutions/IAU-019493",
+      "type": "Répertoire universitaire international",
+      "details": "Adresse du siège à Cadjèhoun, Cotonou; statut privé; autres sites mentionnés sans adresses détaillées.",
+      "reliability": "Élevée pour le siège; sites secondaires à vérifier."
+    },
+    "SRC-011": {
+      "id": "SRC-011",
+      "title": "Les Cours Sonou — liste des campus",
+      "url": "https://lescoursonou-university.org/lcs/",
+      "type": "Site institutionnel",
+      "details": "Mentionne Cotonou/Caboma et Cotonou/Akpakpa; disciplines et contact général.",
+      "reliability": "Élevée pour l’existence des sites; coordonnées physiques d’Akpakpa à préciser."
+    },
+    "SRC-012": {
+      "id": "SRC-012",
+      "title": "ESAE — rentrée et sites de formation (2025)",
+      "url": "https://www.esae.bj/uni/public/actualites/rentree-academique-a-l-esae-ta-nouvelle-vie-commence-ici",
+      "type": "Site institutionnel",
+      "details": "Confirme ESAE Gbédjromèdé et ESAE Akpakpa/Lomnava à Cotonou; adresse et contacts publics.",
+      "reliability": "Élevée."
+    },
+    "SRC-013": {
+      "id": "SRC-013",
+      "title": "HECM — campus officiels",
+      "url": "https://hecm-afrique.net/campus.php",
+      "type": "Site institutionnel",
+      "details": "Confirme les campus de Cotonou/Jéricho et Cotonou/Akpakpa. Le site mentionne également Atrokpocodji, séparé ici car la commune est incertaine.",
+      "reliability": "Élevée pour les deux campus; adresse précise à confirmer."
+    },
+    "SRC-014": {
+      "id": "SRC-014",
+      "title": "ESGIS Bénin — contact officiel",
+      "url": "https://www.esgis.bj/contact",
+      "type": "Site institutionnel",
+      "details": "Adresse Bd de l’Ouémé, Jéricho, Cotonou; email et téléphone.",
+      "reliability": "Élevée."
+    },
+    "SRC-015": {
+      "id": "SRC-015",
+      "title": "IRGIB Africa — contact et sites officiels",
+      "url": "https://irgibafrica.university/contact.html",
+      "type": "Site institutionnel",
+      "details": "Siège Rue 1886, derrière immeuble Air France, Cotonou; centre Akpakpa; email et téléphone.",
+      "reliability": "Élevée pour le siège; adresse précise du centre Akpakpa à confirmer."
+    },
+    "SRC-016": {
+      "id": "SRC-016",
+      "title": "ESM-Bénin — sites et formations",
+      "url": "https://esm-benin.com/",
+      "type": "Site institutionnel",
+      "details": "Confirme le siège à Kouhounou, Cotonou et une liste de sites comprenant Akpakpa; email/téléphone.",
+      "reliability": "Élevée pour l’existence des sites; adresse Akpakpa à préciser."
+    },
+    "SRC-017": {
+      "id": "SRC-017",
+      "title": "ISM Adonaï — fiche WHED/IAU",
+      "url": "https://whed.net/detail_institution.php?Jzo2MF0uIyhRLmBgYApgCg=%3D",
+      "type": "Répertoire universitaire international",
+      "details": "Adresse à Saint-Jean, derrière la Gazette du Golfe, Cotonou; statut privé et domaines.",
+      "reliability": "Élevée."
+    },
+    "SRC-018": {
+      "id": "SRC-018",
+      "title": "IIM Cotonou — fiche WHED/IAU",
+      "url": "https://whed.net/institutions/IAU-024554",
+      "type": "Répertoire universitaire international",
+      "details": "Adresse à l’immeuble Nina Mèches, Cotonou; statut privé et domaines.",
+      "reliability": "Élevée."
+    },
+    "SRC-019": {
+      "id": "SRC-019",
+      "title": "ISCG-Bénin — fiche WHED/IAU",
+      "url": "https://whed.net/detail_institution.php?KDo2MF0sQzxQLCNEYApgCg=%3D",
+      "type": "Répertoire universitaire international",
+      "details": "Adresse Rue 1142, Cotonou; statut privé; site annexe signalé séparément.",
+      "reliability": "Élevée pour le siège; annexe non cartographiée."
+    },
+    "SRC-020": {
+      "id": "SRC-020",
+      "title": "ESGT-Bénin — campus officiel",
+      "url": "https://esgtbenin.com/campus-information/",
+      "type": "Site institutionnel",
+      "details": "Confirme campus Cotonou dans le 8e arrondissement, formations et coordonnées GPS affichées (6°22'37.1\"N, 2°23'40.8\"E).",
+      "reliability": "Élevée; GPS transcrit depuis le site officiel, à confirmer sur Google Maps."
+    },
+    "SRC-021": {
+      "id": "SRC-021",
+      "title": "UPI-ONM — fiche d’établissement à Cotonou",
+      "url": "https://www.goafricaonline.com/bj/465838-upionm-enseignement-superieur-universite-cotonou-benin",
+      "type": "Annuaire professionnel",
+      "details": "Adresse déclarée Rue 12.530, Fidjrossè, Cotonou; téléphone public. Croisée avec la présence de l’établissement dans les listes MESRS/DECSUP.",
+      "reliability": "Moyenne; fiche Google Maps non vérifiée."
+    },
+    "SRC-022": {
+      "id": "SRC-022",
+      "title": "Pigier-Bénin — contact et campus officiel",
+      "url": "https://www.pigier-benin.com/contact",
+      "type": "Site institutionnel",
+      "details": "Adresse Carré 1270, Rue 320 Agontinkon-Ayidoté, Cotonou; distingue le site de Calavi.",
+      "reliability": "Élevée."
+    },
+    "SRC-023": {
+      "id": "SRC-023",
+      "title": "ESSF — campus annoncé à Akpakpa",
+      "url": "https://www.enikeji.me/ecole/ecole-superieure-sainte-felicite",
+      "type": "Annuaire de formations",
+      "details": "Annonce un site à Akpakpa/Cotonou, mais des sources MESRS et annuaires situent aussi ESSF à Godomey/Abomey-Calavi. Conservé seulement comme piste à vérifier.",
+      "reliability": "Moyenne-faible; information contradictoire."
+    },
+    "SRC-024": {
+      "id": "SRC-024",
+      "title": "ISMA — inscription/contact",
+      "url": "https://inscriptions.easylmd.net/isma",
+      "type": "Portail d’inscription utilisé par l’établissement",
+      "details": "Adresse Lot 1804, parcelle A, Fidjrossè; email et téléphones. La présence récente d’ISMA apparaît aussi dans la liste DECSUP 2026.",
+      "reliability": "Moyenne-élevée; point GPS à confirmer."
+    },
+    "SRC-025": {
+      "id": "SRC-025",
+      "title": "Institut Jean-Paul II — fiche de rentrée 2026",
+      "url": "https://test.synergieplus.net/annonce/institut-jean-paul-ii-cotonou",
+      "type": "Annonce institutionnelle / rentrée",
+      "details": "Siège Cadjèhoun, Cotonou; adresse, contacts et rentrée 2026-2027. Présence d’examens 2026 à croiser sur DECSUP.",
+      "reliability": "Moyenne; confirmer auprès de l’institution."
+    },
+    "SRC-026": {
+      "id": "SRC-026",
+      "title": "LaNEM — contacts officiels",
+      "url": "https://www.lanem.bj/contacts/",
+      "type": "Site institutionnel",
+      "details": "Adresse Quartier Menontin, rue de l’A.B.S.S.A, Cotonou; téléphone public; formations numériques.",
+      "reliability": "Élevée pour l’adresse déclarée; statut MESRS non recoupé ici."
+    },
+    "SRC-027": {
+      "id": "SRC-027",
+      "title": "UATM — campus Akpakpa dans l’annuaire MESRS (historique)",
+      "url": "https://enseignementsuperieur.gouv.bj/uploads/documents_directory/92ac6819dcb7993faa3ad282dbb2b6d4.pdf",
+      "type": "Ministère / annuaire historique",
+      "details": "Mentionne GASA-Formation Akpakpa; adresse et fonctionnement actuel non confirmés.",
+      "reliability": "Élevée pour l’historique; site actuel à vérifier."
+    },
+    "SRC-028": {
+      "id": "SRC-028",
+      "title": "ESAE — brochure d’admission (2023-2024)",
+      "url": "https://esae.bj/wp-content/uploads/2023/09/Guide-dInscription-ESAE-2023-20241.pdf",
+      "type": "Site institutionnel",
+      "details": "Adresse de Gbédjromèdé et site Akpakpa/Lomnava, Cotonou.",
+      "reliability": "Élevée."
+    },
+    "SRC-029": {
+      "id": "SRC-029",
+      "title": "FSS-UAC — coordonnées cartographiques (Ceety Boy)",
+      "url": "https://ceetyboy.com/fr/cotonou/faculte-des-sciences-de-la-sante-d2oj",
+      "type": "Répertoire cartographique",
+      "details": "Point cartographique publié à 6.35527, 2.40805; adresse institutionnelle croisée avec SRC-006.",
+      "reliability": "Moyenne — point cartographique secondaire, à confirmer sur le terrain."
+    },
+    "SRC-030": {
+      "id": "SRC-030",
+      "title": "UATM/GASA — géométrie OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/234098281",
+      "type": "OpenStreetMap",
+      "details": "Point géocodé du campus UATM/GASA à 6.3598692, 2.4130338; adresse croisée avec WHED et annuaire MESRS.",
+      "reliability": "Moyenne — point OSM et adresse concordants, fiche Google Maps non contrôlée."
+    },
+    "SRC-031": {
+      "id": "SRC-031",
+      "title": "IRGIB Africa — centre Akpakpa / Unicomer",
+      "url": "https://ceetyboy.com/fr/cotonou/irgib-africa-university-aui4",
+      "type": "Répertoire cartographique; adresse croisée avec le contact officiel",
+      "details": "Point cartographique 6.36503, 2.45172; repère Stade René Pleven à 320 m; adresse Akpakpa/Unicomer recoupée avec l’école.",
+      "reliability": "Moyenne — point secondaire, campus Akpakpa confirmé par IRGIB."
+    },
+    "SRC-032": {
+      "id": "SRC-032",
+      "title": "ISM Adonaï — position cartographique OpenStreetMap",
+      "url": "https://mapcarta.com/fr/W797637916",
+      "type": "OpenStreetMap / Mapcarta; adresse croisée avec WHED et GoAfrica",
+      "details": "Point du campus à 6.36847, 2.41529; adresse C/904, Saint-Jean, derrière la Gazette du Golfe.",
+      "reliability": "Moyenne — point cartographique concordant avec les adresses publiées."
+    },
+    "SRC-033": {
+      "id": "SRC-033",
+      "title": "UPI-ONM — adresse et code Plus",
+      "url": "https://www.africabizinfo.com/fr-BJ/upi-onm-98-70-00-00",
+      "type": "Annuaire cartographique",
+      "details": "Adresse Fidjrossè Fiyégnon 1, von Houdou Ali, carré 1082, en face de l’ABERME; code Plus 9935+W86, Cotonou. Coordonnées calculées depuis le code Plus.",
+      "reliability": "Moyenne — code Plus publié pour la fiche UPI-ONM; position à vérifier visuellement."
+    },
+    "SRC-034": {
+      "id": "SRC-034",
+      "title": "UAC — Annuaire statistique 2024-2025",
+      "url": "https://recherche-universitaire.uac.bj/wp-content/uploads/2026/01/Annuaire_Statistiques_UAC_2024_2025_en_Redaction_31_12_2025.pdf",
+      "type": "Université publique / annuaire officiel",
+      "details": "Entités UAC et localisations par centre universitaire; CEFORP a déplacé certains cours de Cotonou vers le campus principal d’Abomey-Calavi. Source utilisée pour confirmer les activités à Cotonou et qualifier la localisation partielle du CEFORP.",
+      "reliability": "Élevée pour l’appartenance et le centre universitaire déclaré; adresse de bâtiment non fournie."
+    },
+    "SRC-035": {
+      "id": "SRC-035",
+      "title": "ESEP Le Berger — fiche locale",
+      "url": "https://www.goafricaonline.com/bj/10455-esep-berger-enseignement-superieur-universite-cotonou-benin",
+      "type": "Annuaire professionnel",
+      "details": "Adresse Rue 1210, Akpakpa, Cotonou; adresse recoupée avec le site institutionnel et l’avis MESRS historique.",
+      "reliability": "Moyenne — adresse de répertoire; point et fiche Google Maps non vérifiés."
+    },
+    "SRC-036": {
+      "id": "SRC-036",
+      "title": "ESTG — fiche locale",
+      "url": "https://www.goafricaonline.com/bj/437255-estg-enseignement-superieur-universite-cotonou-benin",
+      "type": "Annuaire professionnel",
+      "details": "Adresse 397, Fidjrossè Kpota, Cotonou et contacts publics; activité de l’établissement recoupée dans le portail DECSUP 2026.",
+      "reliability": "Moyenne — adresse de répertoire; point et fiche Google Maps non vérifiés."
+    },
+    "SRC-037": {
+      "id": "SRC-037",
+      "title": "HCUB — fiche locale",
+      "url": "https://www.goafricaonline.com/bj/437253-hcub-enseignement-superieur-univeersite-cotonou-benin",
+      "type": "Annuaire professionnel",
+      "details": "Route du Ministre de la Santé, rue 1084, derrière la Sobebra, Akpakpa, Cotonou; contacts publics.",
+      "reliability": "Moyenne — adresse de répertoire; statut et activité actuels à revalider."
+    },
+    "SRC-038": {
+      "id": "SRC-038",
+      "title": "INMeS — site institutionnel actuel",
+      "url": "https://inmes.uac.bj/",
+      "type": "Site institutionnel UAC",
+      "details": "Adresse publiée : rue 395, avenue Jean-Paul II, Awanleko, Cotonou; contacts et formations actuels.",
+      "reliability": "Élevée pour l’adresse institutionnelle; coordonnées GPS à relever dans Maps."
+    },
+    "SRC-039": {
+      "id": "SRC-039",
+      "title": "ESPAM Formation — fiche locale",
+      "url": "https://www.goafricaonline.com/bj/annuaire/formation-management?p=5",
+      "type": "Annuaire professionnel de formation",
+      "details": "Adresse publiée : Zone d’Ambassade, à côté de l’Hôtel Paloma, Akpakpa, Cotonou; participation DECSUP à recouper.",
+      "reliability": "Moyenne — adresse de répertoire; point Google Maps non vérifié."
+    },
+    "SRC-040": {
+      "id": "SRC-040",
+      "title": "ESTB — annuaire d’enseignement supérieur",
+      "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite?p=2",
+      "type": "Annuaire professionnel",
+      "details": "Adresse publiée : PK3, N’venamédé, Cotonou; activité actuelle à confirmer.",
+      "reliability": "Moyenne-faible — annuaire; actualité à revalider."
+    },
+    "SRC-041": {
+      "id": "SRC-041",
+      "title": "ESEC — fiche locale",
+      "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite?p=2",
+      "type": "Annuaire professionnel",
+      "details": "Rue Wloguédé, enceinte de l’ENEAM, Sikècodji, Cotonou.",
+      "reliability": "Moyenne — adresse de répertoire; activité actuelle à confirmer."
+    },
+    "SRC-042": {
+      "id": "SRC-042",
+      "title": "ISFOP — fiche locale",
+      "url": "https://www.goafricaonline.com/bj/11328-isfop-enseignement-superieur-universite-cotonou-benin",
+      "type": "Annuaire professionnel",
+      "details": "Adresse C/4, derrière la pharmacie Ciné Concorde, Cotonou; une autre fiche signale une succursale avenue Quenum à Saint-Jean.",
+      "reliability": "Moyenne — deux sites/entrées possibles; déterminer le campus actif avant pointage."
+    },
+    "SRC-043": {
+      "id": "SRC-043",
+      "title": "ESPERANZA University — fiche locale",
+      "url": "https://www.goafricaonline.com/bj/406927-esperanza-enseignement-superieur-universite-cotonou-benin",
+      "type": "Annuaire professionnel",
+      "details": "Adresse principale Wlacodji, derrière la Direction Générale de Société Générale Bénin, en face du restaurant Berlin; succursale Rue des Cheminots, Missèbo.",
+      "reliability": "Moyenne — deux sites déclarés; à valider avec l’établissement et Maps."
+    },
+    "SRC-044": {
+      "id": "SRC-044",
+      "title": "ESTIB — annuaire d’enseignement supérieur",
+      "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite",
+      "type": "Annuaire professionnel",
+      "details": "Dégakon, à côté de la station JNP, Akpakpa, Cotonou; activités décrites comme formations techniques et professionnelles.",
+      "reliability": "Moyenne-faible — présence annoncée; vérifier si relève bien du périmètre de l’enseignement supérieur."
+    },
+    "SRC-045": {
+      "id": "SRC-045",
+      "title": "MESRS / DECSUP — établissements candidats aux examens 2026",
+      "url": "https://decsup.bj/",
+      "type": "Ministère / portail officiel",
+      "details": "Liste de dossiers d’examen Licence/Master 2026 par établissement; confirme une activité administrative récente, pas l’adresse ni l’agrément général de chaque programme.",
+      "reliability": "Élevée pour la présence du nom dans le portail 2026; non probante pour l’adresse."
+    },
+    "SRC-046": {
+      "id": "SRC-046",
+      "title": "ESTAM University — contact institutionnel",
+      "url": "https://www.estam-university.edu.bj/contact.html",
+      "type": "Site institutionnel",
+      "details": "Adresse publiée : sixième rue à gauche, près de Tunde Motors et de la station JNP, Cotonou; d’autres annuaires publient un repère COLAS/Petete, à rapprocher.",
+      "reliability": "Moyenne — libellés d’adresse divergents; position exacte à confirmer."
+    },
+    "SRC-047": {
+      "id": "SRC-047",
+      "title": "GoAfrica Online — annuaire enseignement supérieur au Bénin",
+      "url": "https://www.goafricaonline.com/bj/annuaire/enseignement-superieur-universite",
+      "type": "Annuaire professionnel",
+      "details": "Source de découverte des établissements, adresses locales et contacts; entrées parfois anciennes, hors périmètre ou classées trop largement.",
+      "reliability": "Moyenne à faible selon la fiche; ne vaut pas confirmation MESRS."
+    },
+    "SRC-048": {
+      "id": "SRC-048",
+      "title": "MESRS — liste officielle des établissements privés (page actuelle)",
+      "url": "https://enseignementsuperieur.gouv.bj/enseignement/superieur/etablissements_prives",
+      "type": "Ministère / page officielle",
+      "details": "La page donne accès à la liste actualisée des EPES avec formations de Licence et Master; document à télécharger pour vérifier l’agrément actuel.",
+      "reliability": "Élevée pour l’existence de la liste officielle; le fichier n’a pas été téléchargé dans cette session."
+    }
+  }
+}
