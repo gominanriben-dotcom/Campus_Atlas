@@ -1,4 +1,4 @@
-export interface Source {
+ export interface Source {
   id: string;
   title: string;
   url: string;
@@ -57,12 +57,13 @@ export interface Dataset {
 
 export interface Filters {
   query: string;
-  status: string;
-  domain: string;
-  zone: string;
+  status: string[];
+  type: string[];
+  domain: string[];
+  zone: string[];
 }
 
-export const DEFAULT_FILTERS: Filters = { query: '', status: '', domain: '', zone: '' };
+export const DEFAULT_FILTERS: Filters = { query: '', status: [], type: [], domain: [], zone: [] };
 
 export const splitTags = (value?: string) => (value || '')
   .split(/[;,|]/)
@@ -71,14 +72,15 @@ export const splitTags = (value?: string) => (value || '')
 
 export const domainList = (records: Campus[]) => [...new Set(records.flatMap((record) => splitTags(record.domains)))].sort((a, b) => a.localeCompare(b, 'fr'));
 
-export const zoneList = (records: Campus[]) => [...new Set(records.map((record) => record.arr || record.quartier || '').filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr'));
+export const zoneList = (records: Campus[]) => [...new Set(records.flatMap((record) => [record.arr, record.quartier]).filter(Boolean) as string[])].sort((a, b) => a.localeCompare(b, 'fr'));
 
 export function filterRecords(records: Campus[], filters: Filters): Campus[] {
   const needle = filters.query.trim().toLocaleLowerCase('fr');
   return records.filter((record) => {
-    if (filters.status && record.status !== filters.status) return false;
-    if (filters.domain && !splitTags(record.domains).some((domain) => domain === filters.domain)) return false;
-    if (filters.zone && record.arr !== filters.zone && record.quartier !== filters.zone) return false;
+    if (filters.status.length && !filters.status.includes(record.status)) return false;
+    if (filters.type.length && !filters.type.includes(record.type)) return false;
+    if (filters.domain.length && !splitTags(record.domains).some((domain) => filters.domain.includes(domain))) return false;
+    if (filters.zone.length && !filters.zone.some((zone) => record.arr === zone || record.quartier === zone)) return false;
     if (!needle) return true;
     const haystack = [record.id, record.name, record.campus, record.address, record.arr, record.quartier, record.domains, record.fields]
       .filter(Boolean).join(' ').toLocaleLowerCase('fr');
