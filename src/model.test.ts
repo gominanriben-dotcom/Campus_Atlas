@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+ import { describe, expect, it } from 'vitest';
 import { DEFAULT_FILTERS, exportCsv, exportKml, filterRecords, isMappable, normalizeSheetRecord, summarize, type Campus } from './model';
 
 const sample: Campus[] = [
@@ -8,11 +8,11 @@ const sample: Campus[] = [
 ];
 
 describe('filtres combinables', () => {
-  it('filtre le statut', () => expect(filterRecords(sample, { ...DEFAULT_FILTERS, status: 'Privé' }).map((x) => x.id)).toEqual(['B', 'C']));
-  it('filtre le domaine', () => expect(filterRecords(sample, { ...DEFAULT_FILTERS, domain: 'Informatique' }).map((x) => x.id)).toEqual(['A']));
-  it('filtre la zone', () => expect(filterRecords(sample, { ...DEFAULT_FILTERS, zone: 'Gbégamey' }).map((x) => x.id)).toEqual(['A', 'C']));
+  it('filtre le statut', () => expect(filterRecords(sample, { ...DEFAULT_FILTERS, status: ['Privé'] }).map((x) => x.id)).toEqual(['B', 'C']));
+  it('filtre le domaine', () => expect(filterRecords(sample, { ...DEFAULT_FILTERS, domain: ['Informatique'] }).map((x) => x.id)).toEqual(['A']));
+  it('filtre la zone', () => expect(filterRecords(sample, { ...DEFAULT_FILTERS, zone: ['Gbégamey'] }).map((x) => x.id)).toEqual(['A', 'C']));
   it('recherche aussi dans les filières', () => expect(filterRecords(sample, { ...DEFAULT_FILTERS, query: 'infirmiers' }).map((x) => x.id)).toEqual(['B']));
-  it('combine statut, domaine et zone simultanément', () => expect(filterRecords(sample, { query: '', status: 'Privé', domain: 'Gestion', zone: 'Gbégamey' }).map((x) => x.id)).toEqual(['C']));
+  it('combine statut, domaine et zone simultanément', () => expect(filterRecords(sample, { query: '', status: ['Privé'], type: [], domain: ['Gestion'], zone: ['Gbégamey'] }).map((x) => x.id)).toEqual(['C']));
   it('réinitialise à la liste complète', () => expect(filterRecords(sample, DEFAULT_FILTERS)).toHaveLength(3));
 });
 
