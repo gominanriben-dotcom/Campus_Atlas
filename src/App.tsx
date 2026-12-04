@@ -1,14 +1,14 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+ import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Activity, ArrowDownToLine, ArrowUpRight, BookOpen, Building2, Check, ChevronDown,
   CircleHelp, Compass, Download, ExternalLink, FileSpreadsheet, Filter, GraduationCap,
   ListFilter, Map as MapIcon, MapPinned, Menu, RefreshCw, Search,
-  Settings2, SlidersHorizontal, Sparkles, X,
+  Settings2, Sparkles, X,
 } from 'lucide-react';
 import database from './data.json';
 import { MapView } from './MapView';
 import {
-  DEFAULT_FILTERS, domainList, exportCsv, exportKml, filterRecords, isMappable,
+  DEFAULT_FILTERS, domainList, zoneList, exportCsv, exportKml, filterRecords, isMappable,
   mapsSearchUrl, summarize, type Campus, type Dataset, type Filters, type UnresolvedRecord,
 } from './model';
 import { getAppsScriptJsonp, recordsFromSync } from './sync';
@@ -149,19 +149,162 @@ function PageHeading({ eyebrow, title, description, action }: { eyebrow: string;
 }
 
 function FilterControls({ filters, setFilters, records }: { filters: Filters; setFilters: React.Dispatch<React.SetStateAction<Filters>>; records: Campus[] }) {
-  const domains = domainList(records);
-  const zones = [...new Set(records.flatMap((record) => [record.arr, record.quartier]).filter(Boolean))].sort((a, b) => a!.localeCompare(b!, 'fr')) as string[];
-  const update = (key: keyof Filters, value: string) => setFilters((current) => ({ ...current, [key]: value }));
-  const activeCount = [filters.status, filters.domain, filters.zone].filter(Boolean).length;
+  type FilterKey = 'zone' | 'type' | 'status' | 'domain';
+  const [isOpen, setIsOpen] = useState(false);
+  const [activeCategory, setActiveCategory] = useState<FilterKey>('zone');
+  const [search, setSearch] = useState('');
+  const [draft, setDraft] = useState<Filters>(filters);
+
+  const options: Record<FilterKey, string[]> = {
+    zone: zoneList(records),
+    type: [...new Set(records.map((record) => record.type).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr')),
+    status: [...new Set(records.map((record) => record.status).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'fr')),
+    domain: domainList(records),
+  };
+  const categories: { key: FilterKey; label: string }[] = [
+    { key: 'zone', label: 'Localisation' },
+    { key: 'type', label: 'Type d’établissement' },
+    { key: 'status', label: 'Statut' },
+    { key: 'domain', label: 'Domaines de formation' },
+  ];
+  const activeCount = filters.zone.length + filters.type.length + filters.status.length + filters.domain.length;
+
+  const openFilters = () => {
+    setDraft({
+      ...filters,
+      zone: [...filters.zone],
+      type: [...filters.type],
+      status: [...filters.status],
+      domain: [...filters.domain],
+    });
+    setSearch('');
+    setIsOpen(true);
+  };
+
+  const toggleChoice = (key: FilterKey, value: string) => {
+    setDraft((current) => {
+      const selected = current[key];
+      const next = selected.includes(value)
+        ? selected.filter((item) => item !== value)
+        : [...selected, value];
+      return { ...current, [key]: next };
+    });
+  };
+
+  const clearDraft = () => setDraft((current) => ({
+    ...current,
+    zone: [],
+    type: [],
+    status: [],
+    domain: [],
+  }));
+
+  const applyFilters = () => {
+    setFilters((current) => ({
+      ...current,
+      zone: draft.zone,
+      type: draft.type,
+      status: draft.status,
+      domain: draft.domain,
+    }));
+    setIsOpen(false);
+  };
+
+  const visibleOptions = options[activeCategory].filter((option) =>
+    option.toLocaleLowerCase('fr').includes(search.trim().toLocaleLowerCase('fr'))
+  );
+
   return (
-    <div className="filters-bar">
-      <div className="filter-label"><SlidersHorizontal size={15} /><span>Filtres</span>{activeCount > 0 && <span className="filter-count">{activeCount}</span>}</div>
-      <label className="filter-select"><span>Statut</span><select aria-label="Filtrer par statut" value={filters.status} onChange={(event) => update('status', event.target.value)}><option value="">Tous</option><option>Public</option><option>Privé</option><option>À vérifier</option></select><ChevronDown size={13} /></label>
-      <label className="filter-select"><span>Domaine</span><select aria-label="Filtrer par domaine" value={filters.domain} onChange={(event) => update('domain', event.target.value)}><option value="">Tous</option>{domains.map((domain) => <option key={domain}>{domain}</option>)}</select><ChevronDown size={13} /></label>
-      <label className="filter-select zone-select"><span>Zone</span><select aria-label="Filtrer par zone" value={filters.zone} onChange={(event) => update('zone', event.target.value)}><option value="">Toutes</option>{zones.map((zone) => <option key={zone}>{zone}</option>)}</select><ChevronDown size={13} /></label>
-      {activeCount > 0 && <button className="clear-filters" onClick={() => setFilters((current) => ({ ...current, status: '', domain: '', zone: '' }))}><X size={13} />Effacer</button>}
-      <button className="export-inline" onClick={() => download('campus-atlas-cotonou.csv', exportCsv(records), 'text/csv;charset=utf-8')} title="Exporter les résultats filtrés en CSV"><Download size={15} /></button>
-    </div>
+    <>
+      <div className="filters-bar">
+        <button className="filter-trigger" type="button" onClick={openFilters}>
+          <Filter size={16} />
+          <span>Filtres</span>
+          {activeCount > 0 && <span className="filter-count">{activeCount}</span>}
+        </button>
+        {activeCount > 0 && (
+          <button className="clear-filters" type="button" onClick={() => setFilters((current) => ({
+            ...current,
+            zone: [],
+            type: [],
+            status: [],
+            domain: [],
+          }))}>
+            Tout effacer
+          </button>
+        )}
+        <button className="export-inline" type="button" onClick={() => download('campus-atlas-cotonou.csv', exportCsv(records), 'text/csv;charset=utf-8')} title="Exporter les résultats filtrés en CSV">
+          <Download size={15} />
+        </button>
+      </div>
+
+      {isOpen && (
+        <div className="filter-modal-backdrop" onClick={() => setIsOpen(false)}>
+          <section
+            className="filter-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="filter-dialog-title"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <header className="filter-dialog-header">
+              <h2 id="filter-dialog-title">Filtrer les établissements</h2>
+              <button className="filter-close" type="button" aria-label="Fermer les filtres" onClick={() => setIsOpen(false)}>
+                <X size={22} />
+              </button>
+            </header>
+
+            <div className="filter-dialog-body">
+              <nav className="filter-category-list" aria-label="Catégories de filtres">
+                {categories.map((category) => (
+                  <button
+                    key={category.key}
+                    type="button"
+                    className={activeCategory === category.key ? 'filter-category active' : 'filter-category'}
+                    onClick={() => {
+                      setActiveCategory(category.key);
+                      setSearch('');
+                    }}
+                  >
+                    {category.label}
+                    {draft[category.key].length > 0 && <span>{draft[category.key].length}</span>}
+                  </button>
+                ))}
+              </nav>
+
+              <div className="filter-options-panel">
+                <label className="filter-search">
+                  <Search size={18} />
+                  <input
+                    type="search"
+                    value={search}
+                    onChange={(event) => setSearch(event.target.value)}
+                    placeholder={`Rechercher : ${categories.find((item) => item.key === activeCategory)?.label.toLocaleLowerCase('fr')}`}
+                  />
+                </label>
+                <div className="filter-checkbox-list">
+                  {visibleOptions.length > 0 ? visibleOptions.map((option) => (
+                    <label className="filter-checkbox" key={option}>
+                      <input
+                        type="checkbox"
+                        checked={draft[activeCategory].includes(option)}
+                        onChange={() => toggleChoice(activeCategory, option)}
+                      />
+                      <span>{option}</span>
+                    </label>
+                  )) : <p className="filter-no-results">Aucun choix correspondant.</p>}
+                </div>
+              </div>
+            </div>
+
+            <footer className="filter-dialog-footer">
+              <button className="filter-clear-all" type="button" onClick={clearDraft}>Tout effacer</button>
+              <button className="filter-apply" type="button" onClick={applyFilters}>Appliquer</button>
+            </footer>
+          </section>
+        </div>
+      )}
+    </>
   );
 }
 
